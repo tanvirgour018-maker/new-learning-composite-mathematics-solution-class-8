@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>New Learning Composite Mathematics</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: #f0f3f5;
+    padding-bottom: 50px;
+    margin: 0;
+}
+
+.book-header {
+    background: linear-gradient(135deg, #2c3e50, #000000);
+    color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.book-header h1 { margin: 0; font-size: 28px; letter-spacing: 1px; }
+.book-header p { margin: 5px 0 0; opacity: 0.8; }
+
+.box {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 650px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+button {
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    margin: 10px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-block;
+    width: 85%; 
+    max-width: 450px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    filter: brightness(1.1);
+}
+
+button:active { transform: scale(0.95); }
+
+.btn-ch { background: linear-gradient(135deg, #6c5ce7, #a29bfe); }
+.btn-nav { background: linear-gradient(135deg, #95a5a6, #7f8c8d) !important; width: auto !important; min-width: 120px; }
+
+/* Exercise Colors */
+.ex-a { background: linear-gradient(135deg, #FF6B6B, #FF8E8E); }
+.ex-b { background: linear-gradient(135deg, #FF9F43, #FFB142); }
+.ex-c { background: linear-gradient(135deg, #2ED573, #17A06F); }
+.ex-d { background: linear-gradient(135deg, #5352ED, #3498DB); }
+.ex-e { background: linear-gradient(135deg, #8E44AD, #9B59B6); }
+.ex-f { background: linear-gradient(135deg, #ED4C67, #B53471); }
+.ex-g { background: linear-gradient(135deg, #1abc9c, #16a085); }
+.ex-h { background: linear-gradient(135deg, #34495e, #2c3e50); }
+
+.hidden { display: none; }
+
+.question {
+    background: #fff;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    border-left: 6px solid #6c5ce7;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.qtitle { font-weight: bold; font-size: 19px; color: #2d3436; display: block; margin-bottom: 12px; }
+.answer { color: #27ae60; font-weight: bold; font-size: 17px; }
+.step { margin-left: 10px; line-height: 1.7; color: #34495e; }
+h2 { color: #2d3436; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+</style>
+
+<script>
+let lastChapterId = "main-menu";
+
+function showSection(id) {
+    const sections = document.querySelectorAll('.box');
+    sections.forEach(s => s.classList.add("hidden"));
+
+    document.getElementById(id).classList.remove("hidden");
+    if(id.includes("menu") && id !== "main-menu") lastChapterId = id;
+    window.scrollTo(0, 0);
+}
+
+function loadSolution(exName) {
+    showSection("content-area");
+    let solutions = {
+        "1A": `<h2>Exercise <h2>Self Practice 1A</h2>
+
+<style>
+
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.sol {
+    margin-left:15px;
+}
+</style>
+
+<div class="question">
+<div class="qtitle">Q1. Equivalent Rational Numbers</div><br>
+
+<div class="sol">
+<b>(a) <sup>2</sup>/<sub>9</sub></b><br>
+<span class="answer">Answer:</span><br>
+= <sup>4</sup>/<sub>18</sub><br>
+= <sup>6</sup>/<sub>27</sub><br>
+= <sup>8</sup>/<sub>36</sub><br>
+= <sup>10</sup>/<sub>45</sub>
+
+<br><br>
+
+<b>(b) <sup>-3</sup>/<sub>5</sub></b><br>
+<span class="answer">Answer:</span><br>
+= <sup>-6</sup>/<sub>10</sub><br>
+= <sup>-9</sup>/<sub>15</sub><br>
+= <sup>-12</sup>/<sub>20</sub><br>
+= <sup>-15</sup>/<sub>25</sub>
+
+<br><br>
+
+<b>(c) <sup>7</sup>/<sub>-11</sub></b><br>
+<span class="answer">Answer:</span><br>
+= <sup>-7</sup>/<sub>11</sub><br>
+= <sup>-14</sup>/<sub>22</sub><br>
+= <sup>-21</sup>/<sub>33</sub><br>
+= <sup>-28</sup>/<sub>44</sub>
+
+<br><br>
+
+<b>(d) <sup>-6</sup>/<sub>-13</sub></b><br>
+<span class="answer">Answer:</span><br>
+= <sup>6</sup>/<sub>13</sub><br>
+= <sup>12</sup>/<sub>26</sub><br>
+= <sup>18</sup>/<sub>39</sub><br>
+= <sup>24</sup>/<sub>52</sub>
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q2. Write the following rational numbers in standard form</div>
+
+<div class="sol">
+<b>(a) <sup>15</sup>/<sub>20</sub></b><br>
+<span class="answer">Answer:</span> <sup>3</sup>/<sub>4</sub>
+
+<br><br>
+
+<b>(b) <sup>64</sup>/<sub>72</sub></b><br>
+<span class="answer">Answer:</span> <sup>8</sup>/<sub>9</sub>
+
+<br><br>
+
+<b>(c) <sup>-54</sup>/<sub>-63</sub></b><br>
+<span class="answer">Answer:</span> <sup>6</sup>/<sub>7</sub>
+
+<br><br>
+
+<b>(d) <sup>88</sup>/<sub>-99</sub></b><br>
+<span class="answer">Answer:</span> <sup>-8</sup>/<sub>9</sub>
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q3. Write the absolute value</div>
+
+<div class="sol">
+<b>(a) | <sup>17</sup>/<sub>24</sub> |</b><br>
+<span class="answer">Answer:</span> <sup>17</sup>/<sub>24</sub>
+
+<br><br>
+
+<b>(b) | <sup>-35</sup>/<sub>17</sub> |</b><br>
+<span class="answer">Answer:</span> <sup>35</sup>/<sub>17</sub>
+
+<br><br>
+
+<b>(c) | 0 |</b><br>
+<span class="answer">Answer:</span> 0
+
+<br><br>
+
+<b>(d) | <sup>-45</sup>/<sub>8</sub> |</b><br>
+<span class="answer">Answer:</span> <sup>45</sup>/<sub>8</sub>
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q4. Numbers whose absolute value is 5/6</div>
+
+<div class="sol">
+<span class="answer">Answer:</span><br>
+<sup>5</sup>/<sub>6</sub>  and  <sup>-5</sup>/<sub>6</sub>
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q5. Fill in the blanks using > or <</div>
+
+<div class="sol">
+<span class="answer">Answer:</span><br>
+
+(a) -1 &lt; -1/2<br>
+(b) 1 &gt; -2<br>
+(c) 0 &gt; -3<br>
+(d) -5 &lt; -4<br>
+(e) -1/25 &lt; 1/50<br>
+(f) 17/40 &lt; 0.519<br>
+(g) -8.9 &lt; -8 1/4<br>
+(h) -1/2 &gt; -1 5/6
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q6. Which pairs are not equivalent?</div>
+
+<div class="sol">
+<span class="answer">Answer:</span> (a), (b), (c)
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q7. Compare</div>
+
+<div class="sol">
+<span class="answer">Answer:</span><br>
+
+(a) 8/15 &lt; 7/30<br>
+(b) -1/5 &gt; -1/4<br>
+(c) -3/10 &lt; 5/12<br>
+(d) 5/6 = 15/18
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q8. Ascending order</div>
+
+<div class="sol">
+<span class="answer">Answer:</span><br>
+
+(a) -1/4 &lt; 1/2 &lt; 7/8 &lt; 15/16 &lt; 9/40<br><br>
+(b) 5/7 &lt; -7/25 &lt; 9/-4 &lt; -6/5 &lt; 8/11
+</div>
+</div>
+
+
+<div class="question">
+<div class="qtitle">Q9. Descending order</div>
+
+<div class="sol">
+<span class="answer">Answer:</span><br>
+
+(a) -1 5/8 &gt; -1 11/16 &gt; -1 5/6 &gt; 1 11/12 &gt; 17/9<br><br>
+(b) 18/25 &gt; 9/32 &gt; 1/8 &gt; -1/4 &gt; -7/16
+</div>
+</div>
+`,
+        "1B": `<h2>Exercise 1A</h2><div <style>
+.question {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.step {
+    margin-left:20px;
+}
+</style>
+
+<!-- Q1 -->
+<div class="question">
+<div class="qtitle">Q1. Find the sum or difference</div>
+
+<div class="step">
+<b>(a) 7/20 − 11/20</b><br>
+= (7 − 11)/20<br>
+= −4/20<br>
+<span class="answer">Answer: −1/5</span>
+
+<br><br>
+
+<b>(b) −1/12 + 7/12</b><br>
+= 6/12<br>
+<span class="answer">Answer: 1/2</span>
+
+<br><br>
+
+<b>(c) 3/10 − 7/10</b><br>
+= −4/10<br>
+<span class="answer">Answer: −2/5</span>
+
+<br><br>
+
+<b>(d) −5 2/7 − 3/7</b><br>
+= −5 − 5/7<br>
+<span class="answer">Answer: −5 5/7</span>
+
+<br><br>
+
+<b>(e) 112/13 − 229/13</b><br>
+= −117/13<br>
+<span class="answer">Answer: −9</span>
+
+<br><br>
+
+<b>(f) −243/58 + 719/58 − 273/58</b><br>
+= (−243 + 719 − 273)/58<br>
+= 203/58<br>
+<span class="answer">Answer: 203/58</span>
+
+<br><br>
+
+<b>(g) −8 4/5 − 3/5</b><br>
+= −8 − 7/5<br>
+<span class="answer">Answer: −9 2/5</span>
+</div>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<div class="qtitle">Q2. Simplify</div>
+
+<div class="step">
+
+<b>(a) 5/7 − (−3/8)</b><br>
+= 5/7 + 3/8<br>
+= 40/56 + 21/56<br>
+= 61/56<br>
+<span class="answer">Answer: 61/56</span>
+
+<br><br>
+
+<b>(b) 7/18 − 5/6</b><br>
+= 7/18 − 15/18<br>
+= −8/18<br>
+<span class="answer">Answer: −4/9</span>
+
+<br><br>
+
+<b>(c) 3/8 − 5/32</b><br>
+= 12/32 − 5/32<br>
+= 7/32<br>
+<span class="answer">Answer: 7/32</span>
+
+<br><br>
+
+<b>(d) 7/−9 + 1/−6</b><br>
+= −7/9 − 1/6<br>
+= −14/18 − 3/18<br>
+= −17/18<br>
+<span class="answer">Answer: −17/18</span>
+
+<br><br>
+
+<b>(e) 5 4/5 − 3 2/7</b><br>
+= 29/5 − 23/7<br>
+= (203 − 115)/35<br>
+= 88/35<br>
+<span class="answer">Answer: 88/35</span>
+
+<br><br>
+
+<b>(f) 9 − 11 4/7</b><br>
+= 63/7 − 81/7<br>
+= −18/7<br>
+<span class="answer">Answer: −18/7</span>
+
+<br><br>
+
+<b>(g) −8 4/11 − (−9)</b><br>
+= −8 4/11 + 9<br>
+<span class="answer">Answer: 7/11</span>
+
+</div>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<div class="qtitle">Q3. Simplify</div>
+
+<div class="step">
+
+<b>(a) 3/4 − 5/7 + 9/14</b><br>
+= 21/28 − 20/28 + 18/28<br>
+= 19/28<br>
+<span class="answer">Answer: 19/28</span>
+
+</div>
+</div>
+`,
+        "1C": `<h2>Exercise 1A</h2><div <style>
+.question {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.step {
+    margin-left:20px;
+}
+</style>
+
+<div class="question">
+<div class="qtitle">Q1. Multiply</div>
+<div class="step">
+<b>(a) −3/4 × (−8/9)</b><br>
+= (−3 × −8) / (4 × 9)<br>
+= 24/36<br>
+<span class="answer">Answer: 2/3</span>
+<br><br>
+<b>(b) 7/20 × (−5/14)</b><br>
+= (7 × −5) / (20 × 14)<br>
+= −35/280<br>
+<span class="answer">Answer: −1/8</span>
+<br><br>
+<b>(c) −24/49 × 35/36</b><br>
+= (−2/7) × (5/3)<br>
+<span class="answer">Answer: −10/21</span>
+<br><br>
+<b>(d) 17/30 × 45/51</b><br>
+= (1/2) × (3/3)<br>
+<span class="answer">Answer: 1/2</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q2. Multiply</div>
+<div class="step">
+<b>(a) 6 × 1 2/3</b><br>
+= 6 × 5/3<br>
+<span class="answer">Answer: 10</span>
+<br><br>
+<b>(b) −18 × (−4 5/9)</b><br>
+= −18 × (−41/9)<br>
+= 2 × 41<br>
+<span class="answer">Answer: 82</span>
+<br><br>
+<b>(c) 2 1/9 × −7/38</b><br>
+= 19/9 × −7/38<br>
+= (1/9) × (−7/2)<br>
+<span class="answer">Answer: −7/18</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q3. Simplify</div>
+<div class="step">
+<b>(25/4) × (−8/9) × (−3/11) × (22/−35)</b><br>
+= (25/4 × −8/9) × (−3/11 × 22/−35)<br>
+= (−50/9) × (6/35)<br>
+= (−10/3) × (2/7)<br>
+<span class="answer">Answer: −20/21</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q4. Divide</div>
+<div class="step">
+<b>(a) 44/65 ÷ 11/13</b><br>
+= 44/65 × 13/11<br>
+= 4 × 1/5<br>
+<span class="answer">Answer: 4/5</span>
+<br><br>
+<b>(b) −8/17 ÷ 24/−51</b><br>
+= −8/17 × −51/24<br>
+= (−1/1) × (−3/3)<br>
+<span class="answer">Answer: 1</span>
+<br><br>
+<b>(c) −2/25 ÷ 4/35</b><br>
+= −2/25 × 35/4<br>
+= −1/5 × 7/2<br>
+<span class="answer">Answer: −7/10</span>
+<br><br>
+<b>(d) 115 ÷ −23/5</b><br>
+= 115 × −5/23<br>
+= 5 × −5<br>
+<span class="answer">Answer: −25</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q5. Simplify</div>
+<div class="step">
+<b>(a) −1 11/14 ÷ (−1 7/18)</b><br>
+= −25/14 × 18/−25<br>
+<span class="answer">Answer: 9/7 or 1 2/7</span>
+<br><br>
+<b>(b) 6 1/3 ÷ (−2 5/6)</b><br>
+= 19/3 × 6/−17<br>
+= 19 × 2 / −17<br>
+<span class="answer">Answer: −38/17 or −2 4/17</span>
+<br><br>
+<b>(c) −5 1/4 ÷ 7</b><br>
+= −21/4 × 1/7<br>
+<span class="answer">Answer: −3/4</span>
+<br><br>
+<b>(d) 1 1/12 ÷ 2 5/17</b><br>
+= 13/12 × 17/39<br>
+= 1/12 × 17/3<br>
+<span class="answer">Answer: 17/36</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q6. Simplify</div>
+<div class="step">
+<b>(4/9 ÷ 4/7) × 1 2/7</b><br>
+= (4/9 × 7/4) × 9/7<br>
+= 7/9 × 9/7<br>
+<span class="answer">Answer: 1</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q7. Simplify</div>
+<div class="step">
+<b>[ 5 1/2 × (−1 5/6) ] ÷ 2 3/4</b><br>
+= [ 11/2 × −11/6 ] ÷ 11/4<br>
+= −121/12 × 4/11<br>
+<span class="answer">Answer: −11/3 or −3 2/3</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q8. Simplify</div>
+<div class="step">
+<b>( −8/5 ÷ 12 ) × ( −5/6 ÷ (−2) )</b><br>
+= (−8/5 × 1/12) × (−5/6 × 1/−2)<br>
+= (−2/15) × (5/12)<br>
+<span class="answer">Answer: −1/18</span>
+</div>
+</div>
+`,
+
+        "1D": `<h2>Exercise 1A</h2><div <style>
+.question {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.step {
+    margin-left:20px;
+}
+</style>
+
+<div class="question">
+<div class="qtitle">Q1. State the property used by the following statements.</div>
+<div class="step">
+<b>(a) −7/8 × 11/15 = 11/15 × −7/8</b><br>
+<span class="answer">Answer: Commutative Property of Multiplication</span><br><br>
+
+<b>(b) 6/7 × 7/6 = 1</b><br>
+<span class="answer">Answer: Multiplicative Inverse Property</span><br><br>
+
+<b>(c) −1/8 + 1/8 = 0</b><br>
+<span class="answer">Answer: Additive Inverse Property</span><br><br>
+
+<b>(d) −21/29 + 6/19 = 6/19 + (−21/29)</b><br>
+<span class="answer">Answer: Commutative Property of Addition</span><br><br>
+
+<b>(e) −23/70 × 1 = −23/70</b><br>
+<span class="answer">Answer: Multiplicative Identity Property</span><br><br>
+
+<b>(f) 5/8 × (1/2 − 1/3) = 5/8 × 1/2 − 5/8 × 1/3</b><br>
+<span class="answer">Answer: Distributive Property of Multiplication over Subtraction</span><br><br>
+
+<b>(g) (1/2 × 1/3) × 1/5 = 1/2 × (1/3 × 1/5)</b><br>
+<span class="answer">Answer: Associative Property of Multiplication</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q2. Verify the following and state the property used.</div>
+<div class="step">
+<b>(a) 17/135 × 15/−51 = 15/−51 × 17/135</b><br>
+LHS: 17/135 × −15/51 = −255/6885 = −1/27<br>
+RHS: −15/51 × 17/135 = −255/6885 = −1/27<br>
+<span class="answer">Property: Commutative Property</span><br><br>
+
+<b>(e) −19/20 × 1 = 1 × (−19/20) = −19/20</b><br>
+LHS: −19/20, RHS: −19/20<br>
+<span class="answer">Property: Multiplicative Identity</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q4. Using distributivity, find (8/15 × −7/18) + (8/15 × −11/18)</div>
+<div class="step">
+= 8/15 × [ −7/18 + (−11/18) ]<br>
+= 8/15 × [ (−7 − 11)/18 ]<br>
+= 8/15 × [ −18/18 ]<br>
+= 8/15 × (−1)<br>
+<span class="answer">Answer: −8/15</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q5. Find the additive inverse of each of the following.</div>
+<div class="step">
+<b>(a) 5/16</b> → <span class="answer">−5/16</span><br>
+<b>(b) −15/−16 (which is 15/16)</b> → <span class="answer">−15/16</span><br>
+<b>(c) −8/19</b> → <span class="answer">8/19</span><br>
+<b>(d) 20/−23</b> → <span class="answer">20/23</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q6. Write the multiplicative inverse (reciprocal) of each.</div>
+<div class="step">
+<b>(a) −7</b> → <span class="answer">−1/7</span><br>
+<b>(b) 10</b> → <span class="answer">1/10</span><br>
+<b>(c) 17/41</b> → <span class="answer">41/17</span><br>
+<b>(d) 28/−59</b> → <span class="answer">−59/28</span><br>
+<b>(e) −29/−36 (which is 29/36)</b> → <span class="answer">36/29</span><br>
+<b>(f) (1/3 − 1/4) × (−2)</b><br>
+= (1/12) × (−2) = −1/6<br>
+Inverse → <span class="answer">−6</span>
+</div>
+</div>
+`,
+        "1E": `<h2>Exercise 1A</h2><div <style>
+.question {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.step {
+    margin-left:20px;
+}
+</style>
+
+<div class="question">
+<div class="qtitle">Q1. Find one rational number between:</div>
+<div class="step">
+<b>(a) 6 and 8</b><br>
+= (6 + 8) / 2 = 14 / 2<br>
+<span class="answer">Answer: 7</span><br><br>
+
+<b>(b) −3 and 9</b><br>
+= (−3 + 9) / 2 = 6 / 2<br>
+<span class="answer">Answer: 3</span><br><br>
+
+<b>(c) 1/3 and 1/4</b><br>
+= (1/3 + 1/4) / 2 = (7/12) / 2<br>
+<span class="answer">Answer: 7/24</span><br><br>
+
+<b>(d) 1/8 and 3/16</b><br>
+= (2/16 + 3/16) / 2 = (5/16) / 2<br>
+<span class="answer">Answer: 5/32</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q2. Find two rational numbers between:</div>
+<div class="step">
+<b>(a) 4 and 7</b><br>
+Numbers: 5, 6<br>
+<span class="answer">Answer: 5, 6</span><br><br>
+
+<b>(b) −1 and 6</b><br>
+Numbers: 0, 1, 2, 3...<br>
+<span class="answer">Answer: 0, 1</span><br><br>
+
+<b>(c) 1/2 and 7/8</b><br>
+Make denominator 16: 8/16 and 14/16<br>
+<span class="answer">Answer: 9/16, 10/16 (or 5/8)</span><br><br>
+
+<b>(d) −3/4 and 5/6</b><br>
+LCM of 4,6 is 12: −9/12 and 10/12<br>
+<span class="answer">Answer: −8/12, −7/12</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q3. Find three rational numbers between:</div>
+<div class="step">
+<b>(a) −7 and −3</b><br>
+<span class="answer">Answer: −6, −5, −4</span><br><br>
+
+<b>(b) −2/7 and 6/7</b><br>
+<span class="answer">Answer: −1/7, 0, 1/7</span><br><br>
+
+<b>(c) 3/8 and 5/12</b><br>
+LCM is 24: 9/24 and 10/24. Multiply by 4: 36/96 and 40/96<br>
+<span class="answer">Answer: 37/96, 38/96, 39/96</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q4. Find five rational numbers between:</div>
+<div class="step">
+<b>(a) −3 and −8</b><br>
+<span class="answer">Answer: −4, −5, −6, −6.5, −7</span><br><br>
+
+<b>(b) 3/5 and 4/5</b><br>
+Multiply by 10: 30/50 and 40/50<br>
+<span class="answer">Answer: 31/50, 32/50, 33/50, 34/50, 35/50</span><br><br>
+
+<b>(c) 1/6 and 5/9</b><br>
+LCM is 18: 3/18 and 10/18<br>
+<span class="answer">Answer: 4/18, 5/18, 6/18, 7/18, 8/18</span>
+</div>
+</div>
+`,
+        "1F": `<h2>Exercise 1F</h2><div <style>
+.question {
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.qtitle {
+    font-weight:bold;
+    font-size:18px;
+}
+
+.answer {
+    color:#27ae60;
+    font-weight:bold;
+}
+
+.step {
+    margin-left:20px;
+}
+</style>
+
+<div class="question">
+<div class="qtitle">Q1. A group of friends hike 5 3/4 km, stop for lunch, and then hike another 3 1/5 km. How far did they hike?</div>
+<div class="step">
+Total distance = 5 3/4 + 3 1/5<br>
+= 23/4 + 16/5<br>
+= (115 + 64) / 20 = 179/20<br>
+<span class="answer">Answer: 8 19/20 km</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q2. Ms Joshi walks her dog 4/5 km each day. Total distance in 6 days?</div>
+<div class="step">
+Distance = 4/5 × 6<br>
+= 24/5<br>
+<span class="answer">Answer: 4 4/5 km</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q3. Priya completes 1/20 of her painting each day. How much in 5 days?</div>
+<div class="step">
+Work done = 1/20 × 5<br>
+= 5/20<br>
+<span class="answer">Answer: 1/4 of the painting</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q4. Oxygen tank capacity is 245 3/8 L. It contained 219 2/3 L, then 32 1/3 L was used. Unused space?</div>
+<div class="step">
+Current oxygen = 219 2/3 − 32 1/3 = 187 1/3 L<br>
+Unused space = Total Capacity − Current Oxygen<br>
+= 245 3/8 − 187 1/3<br>
+= 1963/8 − 562/3<br>
+= (5889 − 4496) / 24 = 1393/24<br>
+<span class="answer">Answer: 58 1/24 L</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q5. Outside diameter = 3.5 cm, thickness = 25/32 cm. Inside diameter?</div>
+<div class="step">
+Inside Diameter = Outside Diameter − (2 × Thickness)<br>
+= 3.5 − (2 × 25/32)<br>
+= 3.5 − 25/16<br>
+= 3.5 − 1.5625<br>
+<span class="answer">Answer: 1.9375 cm (or 1 15/16 cm)</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q6. Rectangular land 12 1/2 m by 5 1/5 m. 4 flower beds of side 1 m each. Unused area?</div>
+<div class="step">
+Total Area = 12 1/2 × 5 1/5 = 25/2 × 26/5 = 65 sq. m<br>
+Area of 1 flower bed = 1 × 1 = 1 sq. m<br>
+Area of 4 flower beds = 4 sq. m<br>
+Unused Area = 65 − 4<br>
+<span class="answer">Answer: 61 sq. m</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q7. A boy spends 3/5 of money, then 1/4 of remainder. He has ₹15 left. Total money?</div>
+<div class="step">
+Let total money be 'x'.<br>
+After spending 3/5, remainder = 2/5x<br>
+Spends 1/4 of 2/5x = 1/10x<br>
+Final remainder = 2/5x − 1/10x = 3/10x<br>
+3/10x = 15 → x = (15 × 10) / 3<br>
+<span class="answer">Answer: ₹50</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q8. 10 1/2 tonnes of sand shared between builders. One receives 4/7 of total, remaining shared by 3 builders. Each of 3 builders?</div>
+<div class="step">
+Total sand = 21/2 tonnes<br>
+1st builder = 4/7 × 21/2 = 6 tonnes<br>
+Remainder = 21/2 − 6 = 9/2 tonnes<br>
+Each of 3 builders = 9/2 ÷ 3 = 9/2 × 1/3<br>
+<span class="answer">Answer: 1 1/2 tonnes each</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q9. Fraction of life married and widowhood.</div>
+<div class="step">
+Man married = (81 − 27) / 81 = 54/81 = 2/3<br>
+Husband died when woman was 24 + 54 = 78<br>
+Woman widowhood = (91 − 78) / 91 = 13/91 = 1/7<br>
+<span class="answer">Answer: Man (2/3); Woman (1/7)</span>
+</div>
+</div>
+
+<div class="question">
+<div class="qtitle">Q10. Cut circles of diameter 1 1/4 cm from strip 8 3/4 cm by 1 1/4 cm. How many circles and wastage?</div>
+<div class="step">
+Number of circles = (35/4) ÷ (5/4) = 7 circles<br>
+Area of strip = 35/4 × 5/4 = 175/16 sq. cm<br>
+Area of 7 circles = 7 × π × (5/8)² ≈ 8.59 sq. cm<br>
+Wastage = Area of strip − Area of circles<br>
+<span class="answer">Answer: 7 circles; Wastage ≈ 2.34 sq. cm</span>
+</div>
+</div>
+`,
+"2A": `<h2>Exercise 2A - Power (Exponents)</h2>
+        <div class="question">
+            <style>
+    .sol-container {
+        padding: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .exercise-title {
+        background: #1a73e8;
+        color: white;
+        padding: 12px;
+        border-radius: 8px;
+        margin-top: 30px;
+        text-align: center;
+    }
+    .sol-item {
+        margin-bottom: 40px; /* Har question ke baad bada gap */
+        border-bottom: 1px dashed #ddd;
+        padding-bottom: 20px;
+    }
+    .q-text {
+        color: #0d47a1; /* Deep Blue */
+        font-weight: bold;
+        font-size: 18px;
+        display: block;
+        margin-bottom: 15px;
+    }
+    .steps-container {
+        color: #2e7d32; /* Consistent Green */
+        font-weight: 500;
+        line-height: 1.9;
+        font-size: 16px;
+        padding-left: 10px;
+    }
+    .final-val {
+        font-weight: bold;
+        text-decoration: underline;
+    }
+</style>
+
+<div class="sol-container">
+
+    <h2 class="exercise-title">Self Practice 2A</h2>
+
+    <div class="sol-item">
+        <span class="q-text">1. Evaluate:</span>
+        <div class="steps-container">
+            (a) 9⁰ = 1 <br>
+            (b) (1/3)⁰ = 1 <br>
+            (c) (-3 1/21)⁰ = 1 <br>
+            (d) (395,008)⁰ = 1 <br>
+            (e) (3xy / ab - z)⁰ = 1 <br>
+            (f) 1 / (a⁰ + b⁰ + c⁰) = 1 / (1 + 1 + 1) = 1/3 <br>
+            (g) (8⁰ - 2⁰) × 25⁰ = (1 - 1) × 1 = 0 × 1 = 0 <br>
+            (h) (35⁰ + 2⁰ + 3⁰) ÷ 3 = (1 + 1 + 1) ÷ 3 = 3 ÷ 3 = 1
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">2. Simplify and write as a rational number:</span>
+        <div class="steps-container">
+            (a) 6⁻¹ = 1/6 <br>
+            (b) 10⁻¹ = 1/10 <br>
+            (c) 4⁻³ = 1/4³ = 1/64 <br>
+            (d) 2⁻⁷ = 1/2⁷ = 1/128 <br>
+            (e) 3⁻³ = 1/3³ = 1/27 <br>
+            (f) p⁻¹ = 1/p <br>
+            (g) (2/3)⁻² = (3/2)² = 9/4 <br>
+            (h) (-3/4)⁻³ = (-4/3)³ = -64/27 <br>
+            (i) (x + y)⁻² = 1 / (x + y)²
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">3. Find the reciprocal of each of the following:</span>
+        <div class="steps-container">
+            (a) (3)⁻² → Reciprocal is (3)² = 9 <br>
+            (b) ((-5)³)⁻² → ((-5)⁻⁶) → Reciprocal is ((-5)⁶) = 15625 <br>
+            (c) (2/5)⁻³ → Reciprocal is (2/5)³ = 8/125 <br>
+            (d) (2/3)⁻⁴ → Reciprocal is (2/3)⁴ = 16/81
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">4. Write in power notation with positive exponents:</span>
+        <div class="steps-container">
+            (a) 5⁻³ × 5⁻² = 5⁻⁵ = 1/5⁵ <br>
+            (b) 3⁷ × 3⁻⁹ × 3⁶ = 3^(7 - 9 + 6) = 3⁴ <br>
+            (c) (4⁻²)³ = 4⁻⁶ = 1/4⁶ <br>
+            (d) 2⁻⁷ × ((2)⁻³)⁻⁴ = 2⁻⁷ × 2¹² = 2⁵ <br>
+            (e) (4⁻⁸ ÷ 4⁻¹⁰) × 4⁻⁵ = (4²) × 4⁻⁵ = 4⁻³ = 1/4³
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">5. Simplify:</span>
+        <div class="steps-container">
+            (a) (2⁻¹ × 3⁻¹)⁻¹ ÷ 2⁻³ <br>
+            = (1/2 × 1/3)⁻¹ ÷ 1/2³ <br>
+            = (1/6)⁻¹ ÷ 1/8 = 6 ÷ 1/8 = 6 × 8 = 48 <br><br>
+            (b) (4⁻¹ + 8⁻¹) ÷ (2/3)⁻³ <br>
+            = (1/4 + 1/8) ÷ (3/2)³ <br>
+            = (3/8) ÷ (27/8) = 3/8 × 8/27 = 1/9
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">6. Simplify: [(1/2)⁻² - (1/4)⁻²] ÷ (1/3)⁻²</span>
+        <div class="steps-container">
+            = [2² - 4²] ÷ 3² <br>
+            = [4 - 16] ÷ 9 <br>
+            = -12 ÷ 9 = -12/9 = -4/3
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">7. Find m so that 7²ᵐ ÷ 7⁻⁴ = 7⁻⁶:</span>
+        <div class="steps-container">
+            7^(2m - (-4)) = 7⁻⁶ <br>
+            7^(2m + 4) = 7⁻⁶ <br>
+            Comparing powers: 2m + 4 = -6 <br>
+            2m = -10 <br>
+            m = -5
+        </div>
+    </div>`,
+
+        "2B": `<h2>Exercise 2B - Laws of Exponents</h2>
+        <div class="question">
+            
+   
+
+    <div class="sol-item">
+        <style>
+    .sol-container {
+        padding: 15px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .exercise-title {
+        background: #1a73e8;
+        color: white;
+        padding: 12px;
+        border-radius: 8px;
+        margin-top: 30px;
+        text-align: center;
+    }
+    .sol-item {
+        margin-bottom: 40px; /* Har question ke baad bada gap */
+        border-bottom: 1px dashed #ddd;
+        padding-bottom: 20px;
+    }
+    .q-text {
+        color: #0d47a1; /* Deep Blue */
+        font-weight: bold;
+        font-size: 18px;
+        display: block;
+        margin-bottom: 15px;
+    }
+    .steps-container {
+        color: #2e7d32; /* Consistent Green */
+        font-weight: 500;
+        line-height: 1.9;
+        font-size: 16px;
+        padding-left: 10px;
+    }
+    .final-val {
+        font-weight: bold;
+        text-decoration: underline;
+    }
+</style>
+<h2 class="exercise-title">Self Practice 2B</h2>
+
+    <div class="sol-item">
+        <span class="q-text">1. Find the value of each of the following:</span>
+        <div class="steps-container">
+            (a) 10⁻⁴ = 1/10⁴ = 0.0001 <br>
+            (b) 10⁻⁷ = 1/10⁷ = 0.0000001 <br>
+            (c) 10⁻² = 1/10² = 0.01 <br>
+            (d) 10⁻¹⁰ = 0.0000000001
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">  Write in scientific notation:</span>
+        <div class="steps-container">
+            2.(a) 5,700,000 = 5.7 × 10⁶ <br>
+              (b) 8,19,000 = 8.19 × 10⁵ <br>
+              (c) 4,000,000,000 = 4.0 × 10⁹<br>
+              (d) 56,000 = 5.6 × 10⁴ <br>
+            3.(a) 0.000053 = 5.3 &times; 10<sup>-5</sup> <br>
+              (b) 0.000000084 = 8.4 &times; 10<sup>-8</sup> <br>
+              (c) 0.0009 = 9 &times; 10<sup>-4</sup> <br>
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">3. Write in standard form:</span>
+        <div class="steps-container">
+            (a) 0.000053 = 5.3 × 10⁻⁵ <br>
+            (b) 0.000000084 = 8.4 × 10⁻⁸ <br>
+            (c) 0.0009 = 9.0 × 10⁻⁴ <br>
+            (d) 0.0603 = 6.03 × 10⁻² <br>
+            (e) 0.0000000014 = 1.4 × 10⁻⁹ <br>
+            (f) 0.00000021 = 2.1 × 10⁻⁷
+        </div>
+    </div>
+
+    <div class="sol-item">
+        <span class="q-text">4. The distance from Earth to Sun is 149,600,000 km. Write in scientific notation:</span>
+        <div class="steps-container">
+            149,600,000 = 1.496 × 10⁸ km
+        </div>
+    </div>`,
+        
+        "3A": `
+        <div class="question">
+       <div style="font-family: Arial; padding: 20px;">
+
+<h1 style="color: blue; text-align: center; font-size: 32px;">Self Practice 3A</h1>
+
+<ol>
+
+<li>
+Find the following squares:
+<br>(a) 12² = <span style="color:green;">144</span>
+<br>(b) 9² = <span style="color:green;">81</span>
+<br>(c) 28² = <span style="color:green;">784</span>
+<br>(d) 39² = <span style="color:green;">1521</span>
+<br>(e) 215² = <span style="color:green;">46225</span>
+</li>
+
+<br>
+
+<li>
+Factorise and find which of the following numbers are not perfect squares:
+<br>(a) 784 = 28² (Perfect square)
+<br>(b) 1296 = 36² (Perfect square)
+<br>(c) 7500 = Not a perfect square
+<br>(d) 5184 = 72² (Perfect square)
+<br>(e) 980 = Not a perfect square
+<br>(f) 4050 = Not a perfect square
+</li>
+
+<br>
+
+<li>
+Find the smallest number by which each of the given numbers must be multiplied so that the product is a perfect square:
+<br>(a) 240 → <span style="color:green;">15</span>
+<br>(b) 432 → <span style="color:green;">3</span>
+<br>(c) 2592 → <span style="color:green;">2</span>
+<br>(d) 18000 → <span style="color:green;">5</span>
+<br>(e) 21952 → <span style="color:green;">7</span>
+</li>
+
+<br>
+
+<li>
+Find the smallest number by which each of the following numbers should be divided so that the quotient may be a perfect square:
+<br>(a) 98 → <span style="color:green;">2</span>
+<br>(b) 363 → <span style="color:green;">3</span>
+<br>(c) 700 → <span style="color:green;">7</span>
+<br>(d) 4400 → <span style="color:green;">11</span>
+<br>(e) 4374 → <span style="color:green;">6</span>
+</li>
+
+<br>
+
+<li>
+Just by looking at the following numbers, decide which of them:
+<br>(i) may or may not be perfect squares.
+<br>(ii) cannot be perfect squares. Give reasons.
+<br>(a) 537 &nbsp;&nbsp; (b) 1042 &nbsp;&nbsp; (c) 800 &nbsp;&nbsp; (d) 384 &nbsp;&nbsp; (e) 625
+<br>(f) 6398 &nbsp;&nbsp; (g) 33493 &nbsp;&nbsp; (h) 960 &nbsp;&nbsp; (i) 72000 &nbsp;&nbsp; (j) 1571
+</li>
+
+<br>
+
+<li>
+Which of the following numbers would end with digit 1?
+<br>(a) 609² &nbsp;&nbsp; (b) 327² &nbsp;&nbsp; (c) 325² &nbsp;&nbsp; (d) 341² &nbsp;&nbsp; (e) 546²
+<br><span style="color:green;">Answer: 341²</span>
+</li>
+
+<br>
+
+<li>
+Which of the following numbers would have digit 6 at units place?
+<br>(a) 73² &nbsp;&nbsp; (b) 324² &nbsp;&nbsp; (c) 276² &nbsp;&nbsp; (d) 732² &nbsp;&nbsp; (e) 294²
+<br><span style="color:green;">Answer: 324²</span>
+</li>
+
+<br>
+
+<li>
+What will be the units digit in the squares of the following numbers?
+<br>(a) 64² → <span style="color:green;">6</span>
+<br>(b) 93² → <span style="color:green;">9</span>
+<br>(c) 206² → <span style="color:green;">6</span>
+<br>(d) 135² → <span style="color:green;">5</span>
+<br>(e) 499² → <span style="color:green;">1</span>
+<br>(f) 238² → <span style="color:green;">4</span>
+<br>(g) 607² → <span style="color:green;">9</span>
+<br>(h) 652² → <span style="color:green;">4</span>
+<br>(i) 650² → <span style="color:green;">0</span>
+<br>(j) 971² → <span style="color:green;">1</span>
+</li>
+
+<br>
+
+<li>
+The square of which of the following numbers would be an odd number/even number? Give reasons.
+<br>(a) 517 → <span style="color:green;">Odd</span>
+<br>(b) 234 → <span style="color:green;">Even</span>
+<br>(c) 300 → <span style="color:green;">Even</span>
+<br>(d) 718 → <span style="color:green;">Even</span>
+<br>(e) 945 → <span style="color:green;">Odd</span>
+<br>(f) 719 → <span style="color:green;">Odd</span>
+</li>
+
+<br>
+
+<li>
+What will be the number of zeroes in the square of the following numbers?
+<br>(a) 40² = 1600 → <span style="color:green;">2</span>
+<br>(b) 400² = 160000 → <span style="color:green;">4</span>
+<br>(c) 8000² → <span style="color:green;">6</span>
+<br>(d) 60,000² → <span style="color:green;">8</span>
+</li>
+
+<br>
+
+<li>
+How many natural numbers lie between the following pairs of numbers?
+<br>(a) 6² and 7² → <span style="color:green;">12</span>
+<br>(b) 19² and 20² → <span style="color:green;">38</span>
+<br>(c) 49² and 50² → <span style="color:green;">98</span>
+<br>(d) 75² and 76² → <span style="color:green;">150</span>
+</li>
+
+<br>
+
+<li>
+How many non-square numbers lie between the following pairs of numbers?
+<br>(a) 100² and 101² → <span style="color:green;">200</span>
+<br>(b) 215² and 216² → <span style="color:green;">430</span>
+<br>(c) 500² and 501² → <span style="color:green;">1000</span>
+</li>
+
+<br>
+
+<li>
+Express the following as the sum of two consecutive natural numbers:
+<br>(a) 23² = <span style="color:green;">529</span>
+<br>(b) 15² = <span style="color:green;">225</span>
+<br>(c) 19² = <span style="color:green;">361</span>
+<br>(d) 25² = <span style="color:green;">625</span>
+<br>(e) 17² = <span style="color:green;">289</span>
+</li>
+
+<br>
+
+<li>
+Using property of square numbers, find:
+<br>(a) 24² − 23² = <span style="color:green;">47</span>
+<br>(b) 59² − 58² = <span style="color:green;">117</span>
+<br>(c) 75² − 74² = <span style="color:green;">149</span>
+<br>(d) 102² − 101² = <span style="color:green;">203</span>
+</li>
+
+<br>
+
+<li>
+Without adding, find the sum of the following sets of odd numbers:
+<br>(a) 1 + 3 + 5 + 7 + 9 = <span style="color:green;">25</span>
+<br>(b) 1 + 3 + ... + 19 = <span style="color:green;">100</span>
+<br>(c) 1 + 3 + ... + 23 = <span style="color:green;">144</span>
+</li>
+
+<br>
+
+<li>
+Express:
+<br>(a) 169 as the sum of 13 odd numbers → <span style="color:green;">169 = 1+3+5+...+25</span>
+<br>(b) 64 as the sum of 8 odd numbers → <span style="color:green;">64 = 1+3+5+...+15</span>
+</li>
+
+<br>
+
+<li>
+Which of the following sets of three numbers form a Pythagorean triplet?
+<br>(a) (6, 8, 10) ✔
+<br>(b) (14, 48, 50) ✔
+<br>(c) (7, 9, 12) ✖
+<br>(d) (16, 63, 65) ✔
+<br>(e) (12, 25, 37) ✔
+</li>
+
+<br>
+
+<li>
+Observe the following pattern and supply the missing digits:
+<br>11² = 121
+<br>101² = 10201
+<br>1001² = 1002001
+<br>10001² = 100020001
+</li>
+
+<br>
+
+<li>
+Using the given pattern, find the missing numbers:
+<br>1² + 2² + 2² = 3²
+<br>2² + 3² + 6² = 7²
+<br>3² + 4² + 12² = 13²
+<br>4² + 5² + 20² = 21²
+<br>5² + 6² + 30² = 31²
+</li>
+
+</ol>
+
+</div>`,
+        "3B": `
+        <div class="question">
+       <div style="font-family: Arial; padding: 20px;">
+       <div style="font-family: Arial; padding: 20px;">
+
+<h1 style="color: blue; text-align: center; font-size: 32px;">Self Practice 3B</h1>
+
+<ol>
+
+<li>
+Find the two square roots of the following numbers:
+<br>(a) 4 → <span style="color:green;">2 , -2</span>
+<br>(b) 81 → <span style="color:green;">9 , -9</span>
+<br>(c) 196 → <span style="color:green;"> 14 , -14</span>
+<br>(d) 400 → <span style="color:green;"> 20, -20</span>
+<br>(e) 441 → <span style="color:green;"> 21, -21</span>
+<br>(f) 0.0049 → <span style="color:green;"> 0.07, -0.07</span>
+<br>(g) 0.0001 → <span style="color:green;"> 0.01, -0.01</span>
+<br>(h) 3 1/16 → <span style="color:green;"> 1.75, -1.75</span>
+<br>(i) 2 1/4 → <span style="color:green;">   1.5, -1.5</span>
+<br>(j) 0.0289 → <span style="color:green;"> 0.17, -0.17</span>
+</li>
+
+<br>
+
+<li>
+Evaluate the following:
+<br>(a) √36 = <span style="color:green;">6</span>
+<br>(b) −√9 = <span style="color:green;">−3</span>
+<br>(c) √121 = <span style="color:green;">11</span>
+<br>(d) −√225 = <span style="color:green;">−15</span>
+<br>(e) √361 = <span style="color:green;">19</span>
+<br>(f) √900 = <span style="color:green;">30</span>
+<br>(g) √0.09 = <span style="color:green;">0.3</span>
+<br>(h) √0.0256 = <span style="color:green;">0.16</span>
+<br>(i) √2.25 = <span style="color:green;">1.5</span>
+<br>(j) √(4 25/36) = <span style="color:green;">13/6</span>
+</li>
+
+<br>
+
+<li>
+Solve:
+<br>(a) x² = 1 → <span style="color:green;">x = ±1</span>
+<br>(b) 12x² = 108 → <span style="color:green;">x = ±3</span>
+<br>(c) x² − 17 = −1 → <span style="color:green;">x = ±4</span>
+<br>(d) x² = 16/25 → <span style="color:green;">x = ±4/5</span>
+</li>
+
+<br>
+
+<li>
+Find the square root by prime factorisation:
+<br>(a) 484 → <span style="color:green;">22</span>
+<br>(b) 2500 → <span style="color:green;">50</span>
+<br>(c) 2025 → <span style="color:green;">45</span>
+<br>(d) 2916 → <span style="color:green;">54</span>
+<br>(e) 2401 → <span style="color:green;">49</span>
+<br>(f) 6084 → <span style="color:green;">78</span>
+<br>(g) 1 184/441 = 625/441 → √ = <span style="color:green;">25/21</span>
+<br>(h) 0.1936 → <span style="color:green;">0.44</span>
+<br>(i) 0.0576 → <span style="color:green;">0.24</span>
+<br>(j) 40.96 → <span style="color:green;">6.4</span>
+</li>
+
+<br>
+
+<li>
+Find the smallest number to multiply to make a perfect square:
+<br>(a) 768 = 2⁸ × 3 → <span style="color:green;">3</span>
+<br>(b) 200 = 2³ × 5² → <span style="color:green;">2</span>
+<br>(c) 2880 = 2⁶ × 3² × 5 → <span style="color:green;">5</span>
+<br>(d) 16807 = 7⁵ → <span style="color:green;">7</span>
+<br>(e) 1331 = 11³ → <span style="color:green;">11</span>
+</li>
+
+<br>
+
+<li>
+Find the smallest number to divide to make a perfect square:
+<br>(a) 3125 = 5⁵ → <span style="color:green;">5</span>
+<br>(b) 1800 = 2³ × 3² × 5² → <span style="color:green;">2</span>
+<br>(c) 1008 = 2⁴ × 3² × 7 → <span style="color:green;">7</span>
+<br>(d) 6912 = 2⁸ × 3³ → <span style="color:green;">3</span>
+<br>(e) 2925 = 3² × 5² × 13 → <span style="color:green;">13</span>
+</li>
+
+<br>
+
+<li>
+Find the smallest square number divisible by 8, 15 and 20:
+<br>LCM = 120 = 2³ × 3 × 5  
+<br>Make pairs → multiply by 2 × 3 × 5 = 30  
+<br>Required number = 120 × 30 = <span style="color:green;">3600</span>
+</li>
+
+<br>
+
+<li>
+Find the least square number exactly divisible by 3, 4, 5, 6 and 8:
+<br>LCM = 120  
+<br>Make it perfect square → multiply by 30  
+<br>Answer = <span style="color:green;">3600</span>
+</li>
+
+<br>
+
+<li>
+Area of square plot = 101 1/400 m²  
+<br>= 40401/400  
+<br>Side = √(40401/400) = √40401 / 20 = 201/20  
+<br>= <span style="color:green;">10.05 m</span>
+</li>
+
+<br>
+
+<li>
+Find the value of √(162 + √38 + √121):
+<br>= √(162 + 6.164 + 11)  
+<br>= √179.164  
+<br>= <span style="color:green;">≈ 13.39</span>
+</li>
+
+<br>
+
+<li>
+Given √3136 = 56, find √31.36 + √0.3136:
+<br>√31.36 = 5.6  
+<br>√0.3136 = 0.56  
+<br>Sum = <span style="color:green;">6.16</span>
+</li>
+
+
+
+</ol>
+
+</div>`,
+
+
+    };
+    document.getElementById("solution-box").innerHTML = solutions[exName] ;
+}
+
+function goBackToChapter() {
+    showSection(lastChapterId);
+}
+</script>
+
+</head>
+<body>
+
+    <div class="book-header">
+        <h1>New Learning Composite Mathematics</h1>
+        <p>Class 8 Solutions - CBSE/ICSE</p>
+    </div>
+
+    <div id="main-menu" class="box">
+        <h2>📚 Select Chapter</h2>
+        <button class="btn-ch" onclick="showSection('ch1-menu')">Chapter 1: Rational Numbers</button>
+        <button class="btn-ch" onclick="showSection('ch2-menu')">Chapter 2: Power (Exponents)</button>
+        <button class="btn-ch" onclick="showSection('ch3-menu')">Chapter 3: Squares & Square Roots</button>
+        <button class="btn-ch" onclick="showSection('ch4-menu')">Chapter 4: Cubes & Cube Roots</button>
+        <button class="btn-ch" onclick="showSection('ch5-menu')">Chapter 5: Playing with Numbers</button>
+        <button class="btn-ch" onclick="showSection('ch6-menu')">Chapter 6: Algebraic Expressions</button>
+        <button class="btn-ch" onclick="showSection('ch7-menu')">Chapter 7: Factorization</button>
+        <button class="btn-ch" onclick="showSection('ch8-menu')">Chapter 8: Linear Equations</button>
+        <button class="btn-ch" onclick="showSection('ch9-menu')">Chapter 9: Variation</button>
+        <button class="btn-ch" onclick="showSection('ch10-menu')">Chapter 10: Quadrilaterals</button>
+        <button class="btn-ch" onclick="showSection('ch11-menu')">Chapter 11: 3D Shapes in 2D</button>
+        <button class="btn-ch" onclick="showSection('ch12-menu')">Chapter 12: Mensuration</button>
+        <button class="btn-ch" onclick="showSection('ch13-menu')">Chapter 13: Data Handling</button>
+        <button class="btn-ch" onclick="showSection('ch14-menu')">Chapter 14: Probability</button>
+        <button class="btn-ch" onclick="showSection('ch15-menu')">Chapter 15: Line Graphs</button>
+    </div>
+
+    <div id="ch1-menu" class="box hidden">
+        <h2>Chapter 1: Rational Numbers</h2>
+        <button class="ex-a" onclick="loadSolution('1A')">Exercise 1A</button>
+        <button class="ex-b" onclick="loadSolution('1B')">Exercise 1B</button>
+        <button class="ex-c" onclick="loadSolution('1C')">Exercise 1C</button>
+        <button class="ex-d" onclick="loadSolution('1D')">Exercise 1D</button>
+        <button class="ex-e" onclick="loadSolution('1E')">Exercise 1E</button>
+        <button class="ex-f" onclick="loadSolution('1F')">Exercise 1F</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch2-menu" class="box hidden">
+        <h2>Chapter 2: Power (Exponents)</h2>
+        <button class="ex-a" onclick="loadSolution('2A')">Exercise 2A</button>
+        <button class="ex-b" onclick="loadSolution('2B')">Exercise 2B</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch3-menu" class="box hidden">
+        <h2>Chapter 3: Squares & Square Roots</h2>
+        <button class="ex-a" onclick="loadSolution('3A')">Exercise 3A</button>
+        <button class="ex-b" onclick="loadSolution('3B')">Exercise 3B</button>
+        <button class="ex-c" onclick="loadSolution('3C')">Exercise 3C</button>
+        <button class="ex-d" onclick="loadSolution('3D')">Exercise 3D</button>
+        <button class="ex-e" onclick="loadSolution('3E')">Exercise 3E</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch4-menu" class="box hidden">
+        <h2>Chapter 4: Cubes & Cube Roots</h2>
+        <button class="ex-a" onclick="loadSolution('4A')">Exercise 4A</button>
+        <button class="ex-b" onclick="loadSolution('4B')">Exercise 4B</button>
+        <button class="ex-c" onclick="loadSolution('4C')">Exercise 4C</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch5-menu" class="box hidden">
+        <h2>Chapter 5: Playing with Numbers</h2>
+        <button class="ex-a" onclick="loadSolution('5A')">Exercise 5A</button>
+        <button class="ex-b" onclick="loadSolution('5B')">Exercise 5B</button>
+        <button class="ex-c" onclick="loadSolution('5C')">Exercise 5C</button>
+        <button class="ex-d" onclick="loadSolution('5D')">Exercise 5D</button>
+        <button class="ex-e" onclick="loadSolution('5E')">Exercise 5E</button>
+        <button class="ex-f" onclick="loadSolution('5F')">Exercise 5F</button>
+        <button class="ex-g" onclick="loadSolution('5G')">Exercise 5G</button>
+        <button class="ex-h" onclick="loadSolution('5H')">Exercise 5H</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch6-menu" class="box hidden">
+        <h2>Chapter 6: Algebraic Expressions</h2>
+        <button class="ex-a" onclick="loadSolution('6A')">Exercise 6A</button>
+        <button class="ex-b" onclick="loadSolution('6B')">Exercise 6B</button>
+        <button class="ex-c" onclick="loadSolution('6C')">Exercise 6C</button>
+        <button class="ex-d" onclick="loadSolution('6D')">Exercise 6D</button>
+        <button class="ex-e" onclick="loadSolution('6E')">Exercise 6E</button>
+        <button class="ex-f" onclick="loadSolution('6F')">Exercise 6F</button>
+        <button class="ex-g" onclick="loadSolution('6G')">Exercise 6G</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch7-menu" class="box hidden">
+        <h2>Chapter 7: Factorization</h2>
+        <button class="ex-a" onclick="loadSolution('7A')">Exercise 7A</button>
+        <button class="ex-b" onclick="loadSolution('7B')">Exercise 7B</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch8-menu" class="box hidden">
+        <h2>Chapter 8: Linear Equations</h2>
+        <button class="ex-a" onclick="loadSolution('8A')">Exercise 8A</button>
+        <button class="ex-b" onclick="loadSolution('8B')">Exercise 8B</button>
+        <br><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button>
+    </div>
+
+    <div id="ch9-menu" class="box hidden"><h2>Chapter 9: Variation</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch10-menu" class="box hidden"><h2>Chapter 10: Quadrilaterals</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch11-menu" class="box hidden"><h2>Chapter 11: 3D Shapes in 2D</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch12-menu" class="box hidden"><h2>Chapter 12: Mensuration</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch13-menu" class="box hidden"><h2>Chapter 13: Data Handling</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch14-menu" class="box hidden"><h2>Chapter 14: Probability</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+    <div id="ch15-menu" class="box hidden"><h2>Chapter 15: Line Graphs</h2><br><button class="btn-nav" onclick="showSection('main-menu')">⬅ Back</button></div>
+
+    <div id="content-area" class="box hidden">
+        <div id="solution-box"></div>
+        <br><button class="btn-nav" onclick="goBackToChapter()">⬅ Back to List</button>
+    </div>
+
+</body>
+</html>
+
+
+   
